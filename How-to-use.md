@@ -2,7 +2,7 @@
 
 1 Open exe.sci.ai page in your browser. You will see the form:
 
-![how-to-1](../images/how-to-1.png)
+![how-to-1](images/how-to-1.png)
 
 2 The app allows you to upload both URLs in text and in a file. Tab with text upload is active by default:
 
